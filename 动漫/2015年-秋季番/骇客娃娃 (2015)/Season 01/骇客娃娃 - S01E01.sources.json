@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "0e1d3f2a131e",
+  "title": "骇客娃娃",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/骇客娃娃 (2015)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "骇客娃娃 第1话 私人娱乐AI！骇客娃娃！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-10-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep70859",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 471000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 70859,
+        "cid": 94481552,
+        "bvid": "BV13s41127QJ",
+        "season_id": 2721,
+        "title": "1",
+        "long_title": "私人娱乐AI！骇客娃娃！",
+        "duration_ms": 471000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

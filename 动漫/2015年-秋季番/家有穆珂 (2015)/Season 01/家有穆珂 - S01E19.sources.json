@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "487d5430f70a",
+  "title": "家有穆珂",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/家有穆珂 (2015)",
+  "season": 1,
+  "episode": 19,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "家有穆珂 第19话 穆珂的咕噜咕噜停不下来！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-02-14",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep83884",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 749000
+      },
+      "episode": 19,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 19,
+        "ep_id": 83884,
+        "cid": 6160930,
+        "bvid": "BV1Gs411976p",
+        "season_id": 2794,
+        "title": "19",
+        "long_title": "穆珂的咕噜咕噜停不下来！",
+        "duration_ms": 749000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

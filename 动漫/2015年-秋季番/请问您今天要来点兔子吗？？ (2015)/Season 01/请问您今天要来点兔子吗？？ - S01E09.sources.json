@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "140347e82afe",
+  "title": "请问您今天要来点兔子吗？？",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/请问您今天要来点兔子吗？？ (2015)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "请问您今天要来点兔子吗？？ 第9话 毛球发动特攻 发出了残酷的钮扣",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-12-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep80665",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1441000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 80665,
+        "cid": 97842603,
+        "bvid": "BV1Qs411d7sH",
+        "season_id": 2762,
+        "title": "9",
+        "long_title": "毛球发动特攻 发出了残酷的钮扣",
+        "duration_ms": 1441000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

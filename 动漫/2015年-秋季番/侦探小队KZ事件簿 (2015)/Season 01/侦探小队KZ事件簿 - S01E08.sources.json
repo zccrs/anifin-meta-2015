@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "a957fa3a5473",
+  "title": "侦探小队KZ事件簿",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/侦探小队KZ事件簿 (2015)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "侦探小队KZ事件簿 第8话 鸡蛋汉堡知道 其四",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-11-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep79328",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 540100
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 79328,
+        "cid": 5179620,
+        "bvid": "BV1Cs411d7uW",
+        "season_id": 2738,
+        "title": "8",
+        "long_title": "鸡蛋汉堡知道 其四",
+        "duration_ms": 540100
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

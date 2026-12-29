@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "0e1d3f2a131e",
+  "title": "骇客娃娃",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/骇客娃娃 (2015)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "骇客娃娃 第5话 4号可不是徒有虚名的！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-10-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep76023",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 470000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 76023,
+        "cid": 4944661,
+        "bvid": "BV12s41127py",
+        "season_id": 2721,
+        "title": "5",
+        "long_title": "4号可不是徒有虚名的！",
+        "duration_ms": 470000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "8161b29c47d7",
+  "title": "Go! Princess 光之美少女",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-冬季番/Go! Princess 光之美少女 (2015)",
+  "season": 1,
+  "episode": 32,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Go Princess 光之美少女 第32集 小南的未婚夫!?归来的超级豪门子弟!",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1RX4y1M7Jc",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "飞翼愈卫",
+        "play": 42037,
+        "duration_ms": 1268000
+      },
+      "episode": 32,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 32,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1RX4y1M7Jc",
+        "title": "Go Princess 光之美少女 第32集 小南的未婚夫!?归来的超级豪门子弟!",
+        "long_title": "",
+        "duration_ms": 1268000,
+        "author": "飞翼愈卫",
+        "play": 42037
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "618b5cf1a34c",
+  "title": "Concrete Revolutio 超人幻想",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/Concrete Revolutio 超人幻想 (2015)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Concrete Revolutio 超人幻想 第一季 第13话 新宿骚动",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-12-27",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep82141",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1450908
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 82141,
+        "cid": 10520917,
+        "bvid": "BV1Ss41197uR",
+        "season_id": 2741,
+        "title": "13",
+        "long_title": "新宿骚动",
+        "duration_ms": 1450908
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

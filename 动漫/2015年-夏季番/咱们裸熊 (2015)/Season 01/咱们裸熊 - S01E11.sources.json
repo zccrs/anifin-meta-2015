@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "72c707582d25",
+  "title": "咱们裸熊",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-夏季番/咱们裸熊 (2015)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【咱们裸熊S2】E11 熊流感 - Bear Flu",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1nD4y117H2",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "Peach锋芒",
+        "play": 75070,
+        "duration_ms": 696000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1nD4y117H2",
+        "title": "【咱们裸熊S2】E11 熊流感 - Bear Flu",
+        "long_title": "",
+        "duration_ms": 696000,
+        "author": "Peach锋芒",
+        "play": 75070
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

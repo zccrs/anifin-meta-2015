@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "72c707582d25",
+  "title": "咱们裸熊",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-夏季番/咱们裸熊 (2015)",
+  "season": 1,
+  "episode": 21,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【咱们裸熊第一季】第21集 环保袋生活 完整版 手动换台",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Cv4y1i7uw",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "果子酒pro",
+        "play": 8183,
+        "duration_ms": 3621000
+      },
+      "episode": 21,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 21,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Cv4y1i7uw",
+        "title": "【咱们裸熊第一季】第21集 环保袋生活 完整版 手动换台",
+        "long_title": "",
+        "duration_ms": 3621000,
+        "author": "果子酒pro",
+        "play": 8183
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "618b5cf1a34c",
+  "title": "Concrete Revolutio 超人幻想",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/Concrete Revolutio 超人幻想 (2015)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Concrete Revolutio 超人幻想 第一季 第7话 跨过天空再越过星辰",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-11-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep77672",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1450644
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 77672,
+        "cid": 10520902,
+        "bvid": "BV14s411d7DQ",
+        "season_id": 2741,
+        "title": "7",
+        "long_title": "跨过天空再越过星辰",
+        "duration_ms": 1450644
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

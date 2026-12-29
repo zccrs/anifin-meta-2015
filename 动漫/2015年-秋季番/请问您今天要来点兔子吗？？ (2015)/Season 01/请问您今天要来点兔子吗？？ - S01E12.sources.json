@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "140347e82afe",
+  "title": "请问您今天要来点兔子吗？？",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/请问您今天要来点兔子吗？？ (2015)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "请问您今天要来点兔子吗？？ 第12话 宝物就是你决定性的瞬间",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-12-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep82138",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1438000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 82138,
+        "cid": 10734477,
+        "bvid": "BV1ds411972s",
+        "season_id": 2762,
+        "title": "12",
+        "long_title": "宝物就是你决定性的瞬间",
+        "duration_ms": 1438000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
