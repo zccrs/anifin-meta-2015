@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "work_id": "990bd6bbfe30",
+  "title": "凹凸世界",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/凹凸世界 (2015)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] AOTU WORLD REBORN - S01E05 (凹凸世界·新生; AOTU Shijie Reborn) [BILI.WEB-DL 1080P AVC, AAC, SUB][D71517E8]",
+      "magnet": "magnet:?xt=urn:btih:fa3b8f5543ced620233e6526be18c4fb29a17134&dn=%5BGecko%5D%20AOTU%20WORLD%20REBORN%20-%20S01E05%20%28%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%C2%B7%E6%96%B0%E7%94%9F%3B%20AOTU%20Shijie%20Reborn%29%20%5BBILI.WEB-DL%2010",
+      "infohash": "fa3b8f5543ced620233e6526be18c4fb29a17134",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 17 May 2026 10:09:11 -0000",
+      "page_url": "https://nyaa.si/download/2110983.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] AOTU WORLD REBORN - S01E05 (凹凸世界·新生; AOTU Shijie Reborn) [BILI.WEB-DL 1080P AVC, AAC][D123F0AB]",
+      "magnet": "magnet:?xt=urn:btih:1dedbe8f69a626b91622aabaa084ee0d6148eeba&dn=%5BGecko%5D%20AOTU%20WORLD%20REBORN%20-%20S01E05%20%28%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%C2%B7%E6%96%B0%E7%94%9F%3B%20AOTU%20Shijie%20Reborn%29%20%5BBILI.WEB-DL%2010",
+      "infohash": "1dedbe8f69a626b91622aabaa084ee0d6148eeba",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 17 May 2026 10:02:38 -0000",
+      "page_url": "https://nyaa.si/download/2110981.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

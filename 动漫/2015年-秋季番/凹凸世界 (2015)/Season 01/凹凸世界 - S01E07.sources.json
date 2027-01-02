@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "work_id": "990bd6bbfe30",
+  "title": "凹凸世界",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/凹凸世界 (2015)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] AOTU WORLD REBORN - S01E07 (凹凸世界 Reborn; AOTU Shijie Reborn) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][DBB33FA4]",
+      "magnet": "magnet:?xt=urn:btih:8e78940cd77de5c11060e297ef4c05e7fe4d2e3e&dn=%5BGecko%5D%20AOTU%20WORLD%20REBORN%20-%20S01E07%20%28%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%20Reborn%3B%20AOTU%20Shijie%20Reborn%29%20%5BBILI.WEB-D",
+      "infohash": "8e78940cd77de5c11060e297ef4c05e7fe4d2e3e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 28 Dec 2026 13:02:47 -0000",
+      "page_url": "https://nyaa.si/download/2202042.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 7
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

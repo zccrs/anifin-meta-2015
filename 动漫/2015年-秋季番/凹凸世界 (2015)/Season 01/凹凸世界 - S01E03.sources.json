@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "work_id": "990bd6bbfe30",
+  "title": "凹凸世界",
+  "year": "2015",
+  "tmdb": "",
+  "path": "动漫/2015年-秋季番/凹凸世界 (2015)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] AOTU WORLD REBORN - S01E03 (凹凸世界·新生; AOTU Shijie Reborn) [BILI.WEB-DL 1080P AVC, AAC, SUB][738A55DC]",
+      "magnet": "magnet:?xt=urn:btih:8afdb0bdcf6bc6401003a8c18a62331c79bad7b3&dn=%5BGecko%5D%20AOTU%20WORLD%20REBORN%20-%20S01E03%20%28%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%C2%B7%E6%96%B0%E7%94%9F%3B%20AOTU%20Shijie%20Reborn%29%20%5BBILI.WEB-DL%2010",
+      "infohash": "8afdb0bdcf6bc6401003a8c18a62331c79bad7b3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 03 May 2026 10:23:04 -0000",
+      "page_url": "https://nyaa.si/download/2105824.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 凹凸世界·Reborn - 第03话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:464865ec491074759d04e9b0e0a956ef123f57d1&dn=%5BDoomdos%5D%20-%20%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%C2%B7Reborn%20-%20%E7%AC%AC03%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "464865ec491074759d04e9b0e0a956ef123f57d1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 01 May 2026 09:20:19 -0000",
+      "page_url": "https://nyaa.si/download/2104878.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 凹凸世界·新生 - 第03话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:8ae5909b3774a88176d4e5644e92a3bb94c7533b&dn=%5BDoomdos%5D%20-%20%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%C2%B7%E6%96%B0%E7%94%9F%20-%20%E7%AC%AC03%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "8ae5909b3774a88176d4e5644e92a3bb94c7533b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 01 May 2026 04:58:00 -0000",
+      "page_url": "https://nyaa.si/download/2104856.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 凹凸世界·Reborn - 第03话 - [<quality>].mp4",
+      "magnet": "magnet:?xt=urn:btih:5c5357bc2ce853464c3f061e95e66a95e3abb8f3&dn=%5BDoomdos%5D%20-%20%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%C2%B7Reborn%20-%20%E7%AC%AC03%E8%AF%9D%20-%20%5B%3Cquality%3E%5D.mp4",
+      "infohash": "5c5357bc2ce853464c3f061e95e66a95e3abb8f3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 07 May 2026 13:45:45 -0000",
+      "page_url": "https://nyaa.si/download/2107091.torrent",
+      "score": 0,
+      "quality": {
+        "group": "Doomdos"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
